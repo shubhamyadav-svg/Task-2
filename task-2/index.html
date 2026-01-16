@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Personal Profile | Your Name</title>
+
+  <!-- Task 2: Link external CSS file -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Accessibility: skip link for keyboard users -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Semantic Header -->
+  <header id="top" class="site-header container">
+    <h1 class="page-title">Your Name</h1>
+    <p class="subtitle">
+      Short bio: Aspiring Web Developer, BTech (CSE), interested in building accessible web pages.
+    </p>
+
+    <!-- Profile Image (add your image in assets folder and update src) -->
+    <img class="profile-img" src="assets/profile.jpg" alt="Profile photo of Your Name" width="160" height="160" />
+
+    <!-- Semantic Nav with internal anchors -->
+    <nav class="site-nav" aria-label="Primary navigation">
+      <ul class="nav-list">
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#education">Education</a></li>
+        <li><a class="nav-link" href="#skills">Skills</a></li>
+        <li><a class="nav-link" href="#projects">Projects</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Semantic Main -->
+  <main id="main" class="container">
+    <!-- About -->
+    <section id="about" class="card">
+      <h2 class="section-title">About Me</h2>
+      <p>
+        I enjoy learning web development and building projects that are clean, readable, and accessible.
+        I focus on writing semantic HTML and improving my fundamentals every day.
+      </p>
+
+      <article class="inner-card">
+        <h3 class="subheading">Quick Highlights</h3>
+        <ul class="list">
+          <li>Learning semantic HTML and accessibility basics</li>
+          <li>Practicing responsive layouts</li>
+          <li>Improving JavaScript fundamentals</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="card">
+      <h2 class="section-title">Education</h2>
+
+      <article class="inner-card">
+        <h3 class="subheading">BTech – Computer Science Engineering</h3>
+        <p><strong>Institute:</strong> Your College Name</p>
+        <p><strong>Duration:</strong> 2022 – 2026</p>
+        <p><strong>CGPA:</strong> X.XX (update)</p>
+      </article>
+
+      <article class="inner-card">
+        <h3 class="subheading">Class XII</h3>
+        <p><strong>Board:</strong> CBSE/State Board (update)</p>
+        <p><strong>Year:</strong> 2022 (update)</p>
+      </article>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="card">
+      <h2 class="section-title">Skills</h2>
+      <ul class="list">
+        <li>HTML5 (Semantic tags, forms)</li>
+        <li>CSS3 (Box model, basic styling)</li>
+        <li>JavaScript (DOM basics)</li>
+        <li>Git & GitHub</li>
+      </ul>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="card">
+      <h2 class="section-title">Projects</h2>
+
+      <article class="inner-card">
+        <h3 class="subheading">Personal Profile Page (Semantic HTML + CSS)</h3>
+        <p>
+          Built a semantic profile page using header, nav, main, section, article, and footer,
+          with internal navigation and class-based CSS styling using the box model.
+        </p>
+      </article>
+
+      <article class="inner-card">
+        <h3 class="subheading">To-Do List (Practice)</h3>
+        <p>
+          A simple JavaScript project to practice DOM manipulation, events, and basic interactivity.
+        </p>
+      </article>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="card">
+      <h2 class="section-title">Contact</h2>
+      <p><strong>Email:</strong> <a href="mailto:youremail@example.com">youremail@example.com</a></p>
+      <p><strong>GitHub:</strong> <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer">github.com/yourusername</a></p>
+      <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer">linkedin.com/in/yourusername</a></p>
+
+      <p><a class="back-top" href="#top">Back to top</a></p>
+    </section>
+  </main>
+
+  <!-- Semantic Footer -->
+  <footer class="site-footer container">
+    <p>© 2026 Your Name. Built using semantic HTML and external CSS.</p>
+  </footer>
+</body>
+</html>

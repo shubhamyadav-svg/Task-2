@@ -1,0 +1,138 @@
+/* ===== Global styles (cascading demo) ===== */
+* {
+  box-sizing: border-box; /* Helps box model behave predictably */
+}
+
+body {
+  margin: 0;               /* remove default browser margin */
+  font-family: Arial, sans-serif;
+  background: #f6f7fb;
+  color: #1a1a1a;
+  line-height: 1.6;
+}
+
+/* Box model utility: centered page width */
+.container {
+  max-width: 900px;
+  margin: 0 auto;          /* margin (outside space) */
+  padding: 16px;           /* padding (inside space) */
+}
+
+/* Skip link (accessibility) */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: #fff;
+  padding: 10px 12px;
+  border: 2px solid #000;
+}
+
+.skip-link:focus {
+  left: 16px;
+  top: 16px;
+}
+
+/* ===== Header styling ===== */
+.site-header {
+  background: #ffffff;
+  border: 1px solid #e5e7eb; /* border (visualize box edge) */
+  border-radius: 12px;
+  margin-top: 16px;
+}
+
+.page-title {
+  margin: 0 0 6px 0;        /* margin controls spacing outside */
+}
+
+.subtitle {
+  margin: 0 0 12px 0;
+}
+
+/* Profile image (box model: border + padding) */
+.profile-img {
+  display: block;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 6px;             /* inside spacing around image */
+  margin: 10px 0 14px 0;     /* outside spacing */
+  background: #fafafa;
+}
+
+/* ===== Navigation ===== */
+.site-nav {
+  margin-top: 10px;
+}
+
+.nav-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.nav-link {
+  display: inline-block;
+  text-decoration: none;
+  color: #1a1a1a;
+  border: 1px solid #d1d5db;
+  background: #ffffff;
+  padding: 8px 10px;        /* padding makes link feel like a button */
+  border-radius: 10px;
+}
+
+.nav-link:hover {
+  background: #f0f3ff;
+}
+
+.nav-link:focus {
+  outline: 3px solid #111;
+  outline-offset: 2px;
+}
+
+/* ===== Sections / Cards ===== */
+.card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 16px;            /* padding inside card */
+  margin: 16px 0;           /* margin between cards */
+}
+
+.section-title {
+  margin-top: 0;
+}
+
+.inner-card {
+  border: 1px dashed #cbd5e1; /* temp visual to see box model */
+  background: #fbfdff;
+  padding: 12px;
+  margin-top: 12px;
+  border-radius: 10px;
+}
+
+/* Lists: spacing hierarchy */
+.list {
+  margin: 8px 0 0 18px;
+  padding: 0;
+}
+
+.list li {
+  margin: 6px 0;
+}
+
+/* ===== Footer ===== */
+.site-footer {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  margin-bottom: 18px;
+}
+
+/* Small link style */
+.back-top {
+  text-decoration: none;
+  border-bottom: 1px solid #999;
+}
